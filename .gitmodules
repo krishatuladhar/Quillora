@@ -1,0 +1,6 @@
+[submodule "Blog-site"]
+	path = Blog-site
+	url = https://github.com/krishatuladhar/Blog-site
+[submodule "blog-site-backend"]
+	path = blog-site-backend
+	url = https://github.com/krishatuladhar/blog-site-backend
